@@ -1,0 +1,16 @@
+{
+  "name": "tempo-timer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-powered Spotify playlist timer — exact-duration playlists matched to your task",
+  "scripts": {
+    "dev": "wrangler dev --remote",
+    "deploy": "wrangler deploy",
+    "db:create": "wrangler d1 create tempo-db",
+    "db:migrate": "wrangler d1 execute tempo-db --file=./migrations/0001_create_tables.sql",
+    "db:migrate:local": "wrangler d1 execute tempo-db --local --file=./migrations/0001_create_tables.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}

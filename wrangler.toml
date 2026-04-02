@@ -1,0 +1,21 @@
+name = "tempo-timer"
+main = "src/worker.js"
+compatibility_date = "2024-12-01"
+
+[ai]
+binding = "AI"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tempo-db"
+database_id = "f7f7a554-92f4-4163-8594-a42e32dcaa05"
+
+[assets]
+directory = "./frontend"
+binding = "ASSETS"
+
+# Set these with: wrangler secret put SPOTIFY_CLIENT_ID, etc.
+# [vars]
+# SPOTIFY_CLIENT_ID = "set-via-secret"
+# SPOTIFY_CLIENT_SECRET = "set-via-secret"
+# SPOTIFY_REDIRECT_URI = "https://tempo-timer.YOUR_SUBDOMAIN.workers.dev/api/callback"
